@@ -47,7 +47,9 @@ Yang masih harus dikerjakan:
 1. Perbaiki metadata lima entri di library Mendeley yang salah sehingga format
    Daftar Pustaka-nya janggal: [4] Azzougui, [6] Johnson, [7] Rahman,
    [13] Priyadarshini, [14] Tureta. Cocokkan dengan PDF di `JURNAL/`.
-   - [14] "Tureta" kemungkinan salah urai nama: penulis artikel Shiroro 330kV
-     adalah Kabiru Tureta **Abubakar**, jadi nama belakangnya Abubakar.
+   - Data yang benar per kolom sudah ditulis di
+     `SKRIPSI PAK HAFIDH/SKRIPSI KUMPUL/KOREKSI_METADATA_MENDELEY.md`.
+   - Pengeditan library Mendeley harus dilakukan di laptop pengguna
+     (laptop belum bisa disambungkan ke sesi cloud).
 2. Sinkronkan ulang sitasi di file setelah metadata diperbaiki.
 3. Unggah versi terbaru Draft BAB 1-2 ke `SKRIPSI PAK HAFIDH/SKRIPSI KUMPUL/`.
